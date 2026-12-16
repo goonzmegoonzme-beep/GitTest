@@ -1,0 +1,11 @@
+.text_box_style{
+    border: 5px red solid;
+    border-radius: 30px;
+}
+#text_box_style{
+    border: 5px blue solid;
+    border-radius: 30px;
+}
+h1{
+    font-size: 10px;
+}
